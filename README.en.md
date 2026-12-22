@@ -55,6 +55,16 @@ We recommend **Codex or Claude**. **Grok Build** is also an option. Once the age
 
 For a first try, **one short sequence** is more than enough. You can send the inputs to ComfyUI without automatically starting generation, then check whether everything looks right.
 
+### Install the Anim Studio skill
+
+[`skills/anim-storyboard`](skills/anim-storyboard) teaches an agent how to work with storyboards, sequences, assets, and video prompts through the Anim Studio MCP. It needs the Anim Studio app and an MCP connection.
+
+1. Choose **Code → Download ZIP** on this repository and extract it.
+2. Copy the whole `skills/anim-storyboard` folder.
+   - Claude Code: `~/.claude/skills/anim-storyboard`
+   - Codex: `~/.codex/skills/anim-storyboard`
+3. Restart the agent.
+
 ## Known issues
 
 - **ChatGPT MCP tunnel:** Remote tunnel connectivity is currently unreliable. Use Codex or Claude for now.

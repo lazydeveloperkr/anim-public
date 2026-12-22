@@ -55,6 +55,16 @@ ComfyUI 버전과 해당 확장 노드 의존성이 맞아야 합니다. JSON을
 
 처음에는 **짧은 Sequence 하나**를 만들어 ComfyUI에 입력만 전송하고 결과를 확인해 보셔도 충분합니다.
 
+### Anim Studio 스킬 설치
+
+[`skills/anim-storyboard`](skills/anim-storyboard)는 에이전트가 Anim Studio MCP로 스토리보드, Sequence, Asset, 영상 프롬프트를 다루는 방법을 정리한 스킬입니다. Anim Studio 앱과 MCP 연결이 필요합니다.
+
+1. 이 저장소에서 **Code → Download ZIP**을 선택하고 압축을 풉니다.
+2. `skills/anim-storyboard` 폴더를 통째로 복사합니다.
+   - Claude Code: `~/.claude/skills/anim-storyboard`
+   - Codex: `~/.codex/skills/anim-storyboard`
+3. 에이전트를 다시 시작합니다.
+
 ## 현재 알려진 문제
 
 - **ChatGPT MCP 터널:** 원격 연결 오류가 있어 사용이 어려울 수 있습니다. 현재는 Codex나 Claude를 권장합니다.
